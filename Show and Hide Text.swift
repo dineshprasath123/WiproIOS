@@ -1,0 +1,15 @@
+import SwiftUI
+struct ContentView: View {
+    @State var show = false
+    var body: some View {
+        VStack {
+            Button("Show Text") {
+                show.toggle()
+            }
+
+            if show {
+                Text("Welcome to SwiftUI!")
+            }
+        }
+    }
+}
