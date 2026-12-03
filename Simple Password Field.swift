@@ -1,0 +1,9 @@
+import SwiftUI
+struct ContentView: View {
+    @State var password = ""
+    var body: some View {
+        SecureField("Enter Password", text: $password)
+            .textFieldStyle(.roundedBorder)
+            .padding()
+    }
+}
