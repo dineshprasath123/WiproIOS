@@ -1,0 +1,7 @@
+import SwiftUI
+struct ContentView: View {
+    var body: some View {
+        ProgressView(value: 0.5)
+            .padding()
+    }
+}
